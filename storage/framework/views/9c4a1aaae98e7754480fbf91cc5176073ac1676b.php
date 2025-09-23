@@ -1,0 +1,1 @@
+<h1>Test me</h1><?php /**PATH /home/loreylolim/projects/smart_tenant/smart_tenant/resources/views/theme/index_main.blade.php ENDPATH**/ ?>
