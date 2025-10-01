@@ -2,3 +2,25 @@
 /.idea
 /.vscode
 node_modules/
+
+# Node modules
+node_modules/
+
+# Laravel cache & logs
+/vendor
+/storage/*.key
+/storage/framework/*
+/storage/logs/*
+/bootstrap/cache/*
+
+# Env files
+.env
+.env.*.php
+.env.local
+
+# Compiled files
+*.pem
+*.key
+*.log
+*.cache
+*.tmp
